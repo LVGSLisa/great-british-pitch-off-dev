@@ -1,0 +1,2207 @@
+{
+  "source": "Willowbank 06/11/2025 map",
+  "roads": [
+    [
+      [
+        194,
+        742
+      ],
+      [
+        207,
+        641
+      ],
+      [
+        223,
+        515
+      ],
+      [
+        242,
+        394
+      ]
+    ],
+    [
+      [
+        133,
+        230
+      ],
+      [
+        131,
+        350
+      ],
+      [
+        145,
+        367
+      ],
+      [
+        242,
+        394
+      ],
+      [
+        365,
+        416
+      ],
+      [
+        510,
+        437
+      ],
+      [
+        640,
+        462
+      ],
+      [
+        768,
+        479
+      ],
+      [
+        815,
+        480
+      ]
+    ],
+    [
+      [
+        131,
+        350
+      ],
+      [
+        125,
+        450
+      ],
+      [
+        116,
+        550
+      ]
+    ],
+    [
+      [
+        310,
+        405
+      ],
+      [
+        288,
+        515
+      ],
+      [
+        279,
+        592
+      ]
+    ],
+    [
+      [
+        516,
+        438
+      ],
+      [
+        494,
+        542
+      ],
+      [
+        479,
+        624
+      ]
+    ],
+    [
+      [
+        648,
+        462
+      ],
+      [
+        626,
+        558
+      ],
+      [
+        609,
+        650
+      ]
+    ],
+    [
+      [
+        815,
+        480
+      ],
+      [
+        841,
+        440
+      ],
+      [
+        909,
+        411
+      ],
+      [
+        996,
+        392
+      ],
+      [
+        1078,
+        354
+      ],
+      [
+        1135,
+        341
+      ],
+      [
+        1199,
+        346
+      ],
+      [
+        1257,
+        381
+      ],
+      [
+        1294,
+        435
+      ],
+      [
+        1300,
+        493
+      ],
+      [
+        1291,
+        570
+      ],
+      [
+        1262,
+        627
+      ],
+      [
+        1220,
+        655
+      ],
+      [
+        1161,
+        656
+      ],
+      [
+        1070,
+        626
+      ],
+      [
+        984,
+        604
+      ],
+      [
+        911,
+        582
+      ],
+      [
+        857,
+        555
+      ],
+      [
+        815,
+        509
+      ],
+      [
+        815,
+        480
+      ]
+    ],
+    [
+      [
+        1042,
+        621
+      ],
+      [
+        1048,
+        565
+      ],
+      [
+        1060,
+        504
+      ],
+      [
+        1085,
+        474
+      ],
+      [
+        1131,
+        467
+      ],
+      [
+        1196,
+        483
+      ]
+    ],
+    [
+      [
+        815,
+        480
+      ],
+      [
+        847,
+        424
+      ],
+      [
+        858,
+        355
+      ],
+      [
+        861,
+        259
+      ]
+    ],
+    [
+      [
+        194,
+        742
+      ],
+      [
+        132,
+        724
+      ]
+    ]
+  ],
+  "cells": [
+    [
+      1410,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1356,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1302,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1248,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1249,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1195,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1141,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1087,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1033,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      979,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      925,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      871,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      817,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      763,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      764,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      710,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      328,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      382,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      436,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      490,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      544,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      598,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      599,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      600,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      601,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      655,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      656,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      711,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      712,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      713,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      714,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      715,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      716,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      717,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      718,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      719,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      720,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      774,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      775,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      776,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      777,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      778,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      779,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      833,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      834,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      835,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      836,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      837,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      838,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      892,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      893,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      894,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      652,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      706,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      760,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      759,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      813,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      867,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      921,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      975,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1029,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      767,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      821,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      875,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      874,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      928,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      982,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1036,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1035,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1089,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      829,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      883,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      937,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      936,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      990,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1044,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1098,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1152,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1151,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1205,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      888,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      942,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      996,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      995,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1049,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1103,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1157,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1211,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1210,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1264,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      840,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      841,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      787,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      788,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      789,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      790,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      736,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      737,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      738,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      739,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      685,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      686,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      687,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      688,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      634,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      635,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      636,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      582,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      583,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      584,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      585,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      639,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      640,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      641,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      695,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      749,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      750,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      804,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      858,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      912,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      913,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      967,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1021,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1075,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1074,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1128,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1182,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1181,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1235,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1234,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1288,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1287,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1286,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1285,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1284,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1283,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1282,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1228,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1227,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1226,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1225,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1171,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1170,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1169,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1168,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1114,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1113,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1112,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1058,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1057,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1003,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1002,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      948,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1173,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1119,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1065,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1011,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      957,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      958,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      904,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      905,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      906,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      852,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      853,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      854,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      855,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      909,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      733,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      679,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      680,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      626,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      572,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      518,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      464,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      410,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1409,
+      {
+        "type": "path"
+      }
+    ],
+    [
+      1408,
+      {
+        "type": "reception",
+        "mapX": 132,
+        "mapY": 724
+      }
+    ],
+    [
+      986,
+      {
+        "type": "toilet",
+        "mapX": 397,
+        "mapY": 536
+      }
+    ],
+    [
+      1109,
+      {
+        "type": "toilet",
+        "mapX": 781,
+        "mapY": 570
+      }
+    ],
+    [
+      1137,
+      {
+        "type": "play",
+        "mapX": 124,
+        "mapY": 596
+      }
+    ],
+    [
+      414,
+      {
+        "type": "play",
+        "mapX": 981,
+        "mapY": 265
+      }
+    ],
+    [
+      1131,
+      {
+        "type": "dog",
+        "mapX": 1370,
+        "mapY": 590
+      }
+    ],
+    [
+      922,
+      {
+        "type": "pitch",
+        "pitchId": 1,
+        "surface": "gravel",
+        "access106": 921,
+        "mapX": 147,
+        "mapY": 515
+      }
+    ],
+    [
+      919,
+      {
+        "type": "pitch",
+        "pitchId": 2,
+        "surface": "gravel",
+        "access106": 921,
+        "mapX": 66,
+        "mapY": 493
+      }
+    ],
+    [
+      815,
+      {
+        "type": "pitch",
+        "pitchId": 3,
+        "surface": "gravel",
+        "access106": 760,
+        "mapX": 152,
+        "mapY": 460
+      }
+    ],
+    [
+      758,
+      {
+        "type": "pitch",
+        "pitchId": 4,
+        "surface": "gravel",
+        "access106": 759,
+        "mapX": 74,
+        "mapY": 436
+      }
+    ],
+    [
+      707,
+      {
+        "type": "pitch",
+        "pitchId": 5,
+        "surface": "gravel",
+        "access106": 706,
+        "mapX": 154,
+        "mapY": 409
+      }
+    ],
+    [
+      650,
+      {
+        "type": "pitch",
+        "pitchId": 6,
+        "surface": "gravel",
+        "access106": 652,
+        "mapX": 83,
+        "mapY": 383
+      }
+    ],
+    [
+      545,
+      {
+        "type": "pitch",
+        "pitchId": 7,
+        "surface": "gravel",
+        "access106": 599,
+        "mapX": 164,
+        "mapY": 337
+      }
+    ],
+    [
+      542,
+      {
+        "type": "pitch",
+        "pitchId": 8,
+        "surface": "gravel",
+        "access106": 544,
+        "mapX": 86,
+        "mapY": 331
+      }
+    ],
+    [
+      437,
+      {
+        "type": "pitch",
+        "pitchId": 9,
+        "surface": "gravel",
+        "access106": 436,
+        "mapX": 168,
+        "mapY": 280
+      }
+    ],
+    [
+      434,
+      {
+        "type": "pitch",
+        "pitchId": 10,
+        "surface": "gravel",
+        "access106": 436,
+        "mapX": 90,
+        "mapY": 278
+      }
+    ],
+    [
+      329,
+      {
+        "type": "pitch",
+        "pitchId": 11,
+        "surface": "gravel",
+        "access106": 328,
+        "mapX": 171,
+        "mapY": 230
+      }
+    ],
+    [
+      326,
+      {
+        "type": "pitch",
+        "pitchId": 12,
+        "surface": "gravel",
+        "access106": 328,
+        "mapX": 98,
+        "mapY": 224
+      }
+    ],
+    [
+      765,
+      {
+        "type": "pitch",
+        "pitchId": 13,
+        "surface": "gravel",
+        "access106": 764,
+        "mapX": 270,
+        "mapY": 438
+      }
+    ],
+    [
+      822,
+      {
+        "type": "pitch",
+        "pitchId": 14,
+        "surface": "gravel",
+        "access106": 821,
+        "mapX": 345,
+        "mapY": 446
+      }
+    ],
+    [
+      873,
+      {
+        "type": "pitch",
+        "pitchId": 15,
+        "surface": "gravel",
+        "access106": 874,
+        "mapX": 260,
+        "mapY": 491
+      }
+    ],
+    [
+      929,
+      {
+        "type": "pitch",
+        "pitchId": 16,
+        "surface": "gravel",
+        "access106": 875,
+        "mapX": 331,
+        "mapY": 497
+      }
+    ],
+    [
+      1034,
+      {
+        "type": "pitch",
+        "pitchId": 17,
+        "surface": "gravel",
+        "access106": 1033,
+        "mapX": 252,
+        "mapY": 545
+      }
+    ],
+    [
+      1037,
+      {
+        "type": "pitch",
+        "pitchId": 18,
+        "surface": "gravel",
+        "access106": 1036,
+        "mapX": 325,
+        "mapY": 556
+      }
+    ],
+    [
+      827,
+      {
+        "type": "pitch",
+        "pitchId": 19,
+        "surface": "gravel",
+        "access106": 774,
+        "mapX": 470,
+        "mapY": 463
+      }
+    ],
+    [
+      882,
+      {
+        "type": "pitch",
+        "pitchId": 20,
+        "surface": "gravel",
+        "access106": 883,
+        "mapX": 541,
+        "mapY": 482
+      }
+    ],
+    [
+      934,
+      {
+        "type": "pitch",
+        "pitchId": 21,
+        "surface": "gravel",
+        "access106": 936,
+        "mapX": 459,
+        "mapY": 515
+      }
+    ],
+    [
+      991,
+      {
+        "type": "pitch",
+        "pitchId": 22,
+        "surface": "gravel",
+        "access106": 937,
+        "mapX": 531,
+        "mapY": 537
+      }
+    ],
+    [
+      1096,
+      {
+        "type": "pitch",
+        "pitchId": 23,
+        "surface": "gravel",
+        "access106": 1151,
+        "mapX": 448,
+        "mapY": 572
+      }
+    ],
+    [
+      1099,
+      {
+        "type": "pitch",
+        "pitchId": 24,
+        "surface": "gravel",
+        "access106": 1098,
+        "mapX": 521,
+        "mapY": 590
+      }
+    ],
+    [
+      993,
+      {
+        "type": "pitch",
+        "pitchId": 25,
+        "surface": "gravel",
+        "access106": 995,
+        "mapX": 590,
+        "mapY": 523
+      }
+    ],
+    [
+      941,
+      {
+        "type": "pitch",
+        "pitchId": 26,
+        "surface": "gravel",
+        "access106": 942,
+        "mapX": 669,
+        "mapY": 510
+      }
+    ],
+    [
+      1101,
+      {
+        "type": "pitch",
+        "pitchId": 27,
+        "surface": "gravel",
+        "access106": 1103,
+        "mapX": 579,
+        "mapY": 575
+      }
+    ],
+    [
+      1104,
+      {
+        "type": "pitch",
+        "pitchId": 28,
+        "surface": "gravel",
+        "access106": 1103,
+        "mapX": 659,
+        "mapY": 570
+      }
+    ],
+    [
+      1209,
+      {
+        "type": "pitch",
+        "pitchId": 29,
+        "surface": "gravel",
+        "access106": 1210,
+        "mapX": 568,
+        "mapY": 629
+      }
+    ],
+    [
+      1212,
+      {
+        "type": "pitch",
+        "pitchId": 30,
+        "surface": "gravel",
+        "access106": 1211,
+        "mapX": 648,
+        "mapY": 629
+      }
+    ],
+    [
+      494,
+      {
+        "type": "pitch",
+        "pitchId": 31,
+        "surface": "grass",
+        "access106": 601,
+        "mapX": 249,
+        "mapY": 297
+      }
+    ],
+    [
+      333,
+      {
+        "type": "pitch",
+        "pitchId": 32,
+        "surface": "grass",
+        "access106": 328,
+        "mapX": 258,
+        "mapY": 223
+      }
+    ],
+    [
+      604,
+      {
+        "type": "pitch",
+        "pitchId": 33,
+        "surface": "grass",
+        "access106": 712,
+        "mapX": 298,
+        "mapY": 361
+      }
+    ],
+    [
+      335,
+      {
+        "type": "pitch",
+        "pitchId": 34,
+        "surface": "grass",
+        "access106": 601,
+        "mapX": 330,
+        "mapY": 240
+      }
+    ],
+    [
+      661,
+      {
+        "type": "pitch",
+        "pitchId": 35,
+        "surface": "grass",
+        "access106": 715,
+        "mapX": 360,
+        "mapY": 370
+      }
+    ],
+    [
+      393,
+      {
+        "type": "pitch",
+        "pitchId": 36,
+        "surface": "grass",
+        "access106": 717,
+        "mapX": 417,
+        "mapY": 261
+      }
+    ],
+    [
+      663,
+      {
+        "type": "pitch",
+        "pitchId": 37,
+        "surface": "grass",
+        "access106": 717,
+        "mapX": 434,
+        "mapY": 383
+      }
+    ],
+    [
+      450,
+      {
+        "type": "pitch",
+        "pitchId": 38,
+        "surface": "grass",
+        "access106": 720,
+        "mapX": 500,
+        "mapY": 285
+      }
+    ],
+    [
+      666,
+      {
+        "type": "pitch",
+        "pitchId": 39,
+        "surface": "grass",
+        "access106": 720,
+        "mapX": 503,
+        "mapY": 396
+      }
+    ],
+    [
+      507,
+      {
+        "type": "pitch",
+        "pitchId": 40,
+        "surface": "grass",
+        "access106": 720,
+        "mapX": 581,
+        "mapY": 303
+      }
+    ],
+    [
+      723,
+      {
+        "type": "pitch",
+        "pitchId": 41,
+        "surface": "grass",
+        "access106": 777,
+        "mapX": 589,
+        "mapY": 410
+      }
+    ],
+    [
+      564,
+      {
+        "type": "pitch",
+        "pitchId": 42,
+        "surface": "grass",
+        "access106": 779,
+        "mapX": 662,
+        "mapY": 327
+      }
+    ],
+    [
+      781,
+      {
+        "type": "pitch",
+        "pitchId": 43,
+        "surface": "grass",
+        "access106": 835,
+        "mapX": 681,
+        "mapY": 420
+      }
+    ],
+    [
+      621,
+      {
+        "type": "pitch",
+        "pitchId": 44,
+        "surface": "grass",
+        "access106": 837,
+        "mapX": 730,
+        "mapY": 355
+      }
+    ],
+    [
+      1165,
+      {
+        "type": "pitch",
+        "pitchId": 45,
+        "surface": "hardstanding",
+        "access106": 1112,
+        "mapX": 843,
+        "mapY": 594
+      }
+    ],
+    [
+      1005,
+      {
+        "type": "pitch",
+        "pitchId": 46,
+        "surface": "hardstanding",
+        "access106": 1058,
+        "mapX": 898,
+        "mapY": 535
+      }
+    ],
+    [
+      1222,
+      {
+        "type": "pitch",
+        "pitchId": 47,
+        "surface": "hardstanding",
+        "access106": 1168,
+        "mapX": 912,
+        "mapY": 619
+      }
+    ],
+    [
+      1061,
+      {
+        "type": "pitch",
+        "pitchId": 48,
+        "surface": "hardstanding",
+        "access106": 1114,
+        "mapX": 950,
+        "mapY": 552
+      }
+    ],
+    [
+      1224,
+      {
+        "type": "pitch",
+        "pitchId": 49,
+        "surface": "hardstanding",
+        "access106": 1170,
+        "mapX": 985,
+        "mapY": 638
+      }
+    ],
+    [
+      1117,
+      {
+        "type": "pitch",
+        "pitchId": 50,
+        "surface": "hardstanding",
+        "access106": 1171,
+        "mapX": 1001,
+        "mapY": 571
+      }
+    ],
+    [
+      1281,
+      {
+        "type": "pitch",
+        "pitchId": 51,
+        "surface": "hardstanding",
+        "access106": 1227,
+        "mapX": 1053,
+        "mapY": 655
+      }
+    ],
+    [
+      959,
+      {
+        "type": "pitch",
+        "pitchId": 52,
+        "surface": "hardstanding",
+        "access106": 958,
+        "mapX": 1105,
+        "mapY": 493
+      }
+    ],
+    [
+      1338,
+      {
+        "type": "pitch",
+        "pitchId": 53,
+        "surface": "hardstanding",
+        "access106": 1284,
+        "mapX": 1121,
+        "mapY": 668
+      }
+    ],
+    [
+      961,
+      {
+        "type": "pitch",
+        "pitchId": 54,
+        "surface": "hardstanding",
+        "access106": 906,
+        "mapX": 1159,
+        "mapY": 506
+      }
+    ],
+    [
+      1340,
+      {
+        "type": "pitch",
+        "pitchId": 55,
+        "surface": "hardstanding",
+        "access106": 1286,
+        "mapX": 1191,
+        "mapY": 687
+      }
+    ],
+    [
+      1120,
+      {
+        "type": "pitch",
+        "pitchId": 56,
+        "surface": "hardstanding",
+        "access106": 1119,
+        "mapX": 1076,
+        "mapY": 580
+      }
+    ],
+    [
+      1344,
+      {
+        "type": "pitch",
+        "pitchId": 57,
+        "surface": "hardstanding",
+        "access106": 1288,
+        "mapX": 1281,
+        "mapY": 669
+      }
+    ],
+    [
+      1177,
+      {
+        "type": "pitch",
+        "pitchId": 58,
+        "surface": "hardstanding",
+        "access106": 1285,
+        "mapX": 1147,
+        "mapY": 598
+      }
+    ],
+    [
+      1183,
+      {
+        "type": "pitch",
+        "pitchId": 59,
+        "surface": "hardstanding",
+        "access106": 1182,
+        "mapX": 1315,
+        "mapY": 600
+      }
+    ],
+    [
+      1180,
+      {
+        "type": "pitch",
+        "pitchId": 60,
+        "surface": "hardstanding",
+        "access106": 1234,
+        "mapX": 1230,
+        "mapY": 607
+      }
+    ],
+    [
+      1020,
+      {
+        "type": "pitch",
+        "pitchId": 61,
+        "surface": "hardstanding",
+        "access106": 1074,
+        "mapX": 1317,
+        "mapY": 529
+      }
+    ],
+    [
+      1019,
+      {
+        "type": "pitch",
+        "pitchId": 62,
+        "surface": "hardstanding",
+        "access106": 1074,
+        "mapX": 1251,
+        "mapY": 538
+      }
+    ],
+    [
+      859,
+      {
+        "type": "pitch",
+        "pitchId": 63,
+        "surface": "hardstanding",
+        "access106": 858,
+        "mapX": 1320,
+        "mapY": 454
+      }
+    ],
+    [
+      857,
+      {
+        "type": "pitch",
+        "pitchId": 64,
+        "surface": "hardstanding",
+        "access106": 858,
+        "mapX": 1244,
+        "mapY": 449
+      }
+    ],
+    [
+      642,
+      {
+        "type": "pitch",
+        "pitchId": 65,
+        "surface": "hardstanding",
+        "access106": 641,
+        "mapX": 1272,
+        "mapY": 356
+      }
+    ],
+    [
+      692,
+      {
+        "type": "pitch",
+        "pitchId": 66,
+        "surface": "hardstanding",
+        "access106": 639,
+        "mapX": 1185,
+        "mapY": 388
+      }
+    ],
+    [
+      531,
+      {
+        "type": "pitch",
+        "pitchId": 67,
+        "surface": "hardstanding",
+        "access106": 585,
+        "mapX": 1216,
+        "mapY": 315
+      }
+    ],
+    [
+      689,
+      {
+        "type": "pitch",
+        "pitchId": 68,
+        "surface": "hardstanding",
+        "access106": 688,
+        "mapX": 1105,
+        "mapY": 375
+      }
+    ],
+    [
+      577,
+      {
+        "type": "pitch",
+        "pitchId": 69,
+        "surface": "hardstanding",
+        "access106": 685,
+        "mapX": 1007,
+        "mapY": 333
+      }
+    ],
+    [
+      741,
+      {
+        "type": "pitch",
+        "pitchId": 70,
+        "surface": "hardstanding",
+        "access106": 687,
+        "mapX": 1041,
+        "mapY": 397
+      }
+    ],
+    [
+      629,
+      {
+        "type": "pitch",
+        "pitchId": 71,
+        "surface": "hardstanding",
+        "access106": 737,
+        "mapX": 949,
+        "mapY": 357
+      }
+    ],
+    [
+      792,
+      {
+        "type": "pitch",
+        "pitchId": 72,
+        "surface": "hardstanding",
+        "access106": 738,
+        "mapX": 969,
+        "mapY": 435
+      }
+    ],
+    [
+      681,
+      {
+        "type": "pitch",
+        "pitchId": 73,
+        "surface": "hardstanding",
+        "access106": 680,
+        "mapX": 890,
+        "mapY": 369
+      }
+    ],
+    [
+      843,
+      {
+        "type": "pitch",
+        "pitchId": 74,
+        "surface": "hardstanding",
+        "access106": 789,
+        "mapX": 898,
+        "mapY": 447
+      }
+    ],
+    [
+      519,
+      {
+        "type": "pitch",
+        "pitchId": 75,
+        "surface": "hardstanding",
+        "access106": 518,
+        "mapX": 896,
+        "mapY": 299
+      }
+    ],
+    [
+      785,
+      {
+        "type": "pitch",
+        "pitchId": 76,
+        "surface": "hardstanding",
+        "access106": 838,
+        "mapX": 799,
+        "mapY": 426
+      }
+    ],
+    [
+      678,
+      {
+        "type": "pitch",
+        "pitchId": 77,
+        "surface": "hardstanding",
+        "access106": 679,
+        "mapX": 808,
+        "mapY": 374
+      }
+    ]
+  ],
+  "approval": "User approved RC5 isometric layout screenshot 2026-12-13. Do not change pitch positions, identities, or existing road geometry."
+}
